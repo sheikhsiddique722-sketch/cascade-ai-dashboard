@@ -68,7 +68,7 @@ cascade-ai-dashboard/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/cascade-ai-dashboard.git
+git clone https://sheikhsiddique722-sketch.github.io/cascade-ai-dashboard/
 ```
 
 Open **index.html** in your preferred web browser to explore the project.
